@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-form">
+      <div class="container">
+        <h3>Product Form</h3>
+        <form onsubmit=handleSubmit(event) class="form">
+            <div class="field">
+                <label for="">NAMES:</label>
+                <input class="input" type="text" id="name">
+            </div>
+            <div class="field">
+                <label for="">DESCRIPTION:</label>
+                <textarea class="input" name="description" id="description" rows="5" cols="10"></textarea>
+            </div>
+            <div class="field">
+                <label for="">NUMBER:</label>
+                <input class="input" type="number" id="price">
+            </div>
+            <div class="field">
+                <label for="image">UPLOAD IMAGE:</label>
+                <input class="input" type="file" id="image" name="image" accept="image/*">
+            </div>
+            <div class="field">
+                <select class="input" id="category" name="category">
+                    <option value=""> SELECT CATEGORY </option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="shoes">Shoes</option>
+                    <option value="cosmetics">Cosmetics</option>
+                    <option value="food">Food</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="quantity">AVAILABLE QUANTITY:</label>
+                <input class="input" type="text" id="available_quantity">
+            </div>
+
+            <div class="btn">
+                <button type="submit">UPLOAD PRODUCT</button>
+            </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
